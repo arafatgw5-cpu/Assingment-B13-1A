@@ -72,9 +72,7 @@ height: 2758px;
   padding:8px 16px;
   border-radius:4px;
   text-decoration:none;
-
 }
-
 .btn-outline {
     border: 1px solid white;
     color: white;
@@ -206,12 +204,75 @@ left: 1.88px;
   color: #02111f;
 }
 .arrow {
-  width: 15.62769603729248;
-height: 13.129034042358398;
-angle: 0 deg;
-opacity: 1;
-top: 3.43px;
-left: 2.19px;
-
+  display: inline-block;
+  transition: transform 0.25s ease;
 }
 
+.footer {
+  background: linear-gradient(135deg, #020b1a, #04162f);
+  color: #ffffff;
+  padding: 40px 60px 20px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  padding-bottom: 30px;
+}
+
+.footer-left .logo {
+  font-size: 28px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-left .logo span {
+  color: #4ade80;
+}
+
+.footer-left .tagline {
+  font-size: 14px;
+  color: #b5c7e3;
+  margin-top: 6px;
+}
+
+.footer-right h4 {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 12px;
+}
+
+.social-icons a {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+  background: #4ade80;
+  color: #02111f;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 14px;
+  color: #cbd5f5;
+  margin-top: 20px;
+}
