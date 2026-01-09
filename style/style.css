@@ -1,3 +1,4 @@
+
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -15,6 +16,16 @@
     display: flex;
     list-style: none;
     gap: 30px;
+    color: rgba(0, 0, 0, 1);
+
+font-family: Inter;
+font-style: Medium;
+font-size: 16px;
+font-weight: 500;
+line-height: 152%;
+letter-spacing: 0%;
+text-align: left;
+text-transform: capitalize;
 }
 
 .nav-links a {
@@ -40,11 +51,14 @@
     color: white;}
    
 .badge {
-    background: rgba(255,255,255,0.2);
-    padding: 5px 15px;
-    border-radius: 20px;
-    font-size: 14px;
-    border: 1px solid rgba(255,255,255,0.4);
+  display: inline-block;
+      background: #ffffff;
+      color: #1e824c;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 20px;
 
 }
 
